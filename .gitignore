@@ -1,0 +1,5 @@
+# Generated feature and target datasets
+/notebooks/X_train.csv
+/notebooks/X_test.csv
+/notebooks/y_train.csv
+/notebooks/y_test.csv
