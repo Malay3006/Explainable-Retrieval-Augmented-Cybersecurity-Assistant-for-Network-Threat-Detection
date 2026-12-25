@@ -1,4 +1,5 @@
 # Generated feature and target datasets
+# Ignoring this files because scaling and encoding make file size bigger so it ignores here 
 /notebooks/X_train.csv
 /notebooks/X_test.csv
 /notebooks/y_train.csv
